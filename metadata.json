@@ -1,0 +1,6 @@
+{
+  "name": "Abigail Obeyvia Simanjuntak — Humas & Komunikasi Digital UNJ",
+  "description": "Website pribadi Abigail Obeyvia Simanjuntak, mahasiswa Humas dan Komunikasi Digital UNJ. Berisi perkenalan, keahlian, karya, dan kontak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
